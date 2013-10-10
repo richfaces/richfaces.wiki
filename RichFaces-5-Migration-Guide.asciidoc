@@ -22,8 +22,8 @@ The nature of the loose coupling means that the widgets are reusable with other 
 == Component migrated so far:
 
 * link:Autocomplete.html[Autocomplete]
-* OrderingList
-* PickList
+* link:OrderingList.html[OrderingList]
+* link:PickList.html[PickList]
 
 == New components
 
