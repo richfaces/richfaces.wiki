@@ -1,1 +1,3 @@
 == Removed attributes
+
+- layout was removed as widget auto-detects layout based on the DOM - there is also no layout=div, since widget supports only list and table layout (div is not IMHO needed)
