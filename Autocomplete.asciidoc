@@ -1,3 +1,10 @@
 == Removed attributes
 
 - layout was removed as widget auto-detects layout based on the DOM - there is also no layout=div, since widget supports only list and table layout (div is not IMHO needed)
+
+- selectitem replaced by select (aliased for now)
+
+== Added attributes
+
+- all autocomplete events: ['search', 'open', 'focus', 'select', 'close', 'change']
+http://api.jqueryui.com/autocomplete/
