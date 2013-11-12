@@ -6,7 +6,7 @@ Warning: Work in progress - it will be refactored and reformatted once done
 ** disabledClass
 ** headerClass
 ** itemClass
-** listWidth, 
+** listWidth
 ** onsource*
 *** _(onsourceblur, onsourceclick, onsourcedblclick, onsourcefocus, onsourcekeydown, onsourcekeypress, onsourcekeyup, onsourcemousedown, onsourcemousemove, onsourcemouseout, onsourcemouseover, onsourcemouseup)_
 ** ontarget*
