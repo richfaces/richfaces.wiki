@@ -2,6 +2,7 @@ Warning: Work in progress - it will be refactored and reformatted once done
 
 * attribute `orderable` is by default `true` in RF5
 * JS API has changed - it contains now only `removeItems` and `addItems`
+* an removed item is added as a first item of source list (it was added as last in RF5)
 * following attributes were removed in RF5: 
 ** disabledClass
 ** headerClass
