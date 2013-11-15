@@ -7,6 +7,7 @@ Warning: Work in progress - it will be refactored and reformatted once done
 * following attributes were removed in RF5: 
 ** disabledClass
 ** headerClass
+** selectItemClass
 ** itemClass
 ** listWidth
 ** onsource*
