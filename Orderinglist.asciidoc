@@ -6,5 +6,9 @@ The following RichFaces 4 attributes are not present in RichFaces 5:
 * headerClass
 * itemClass
 * selectItemClass
+
+* onlist*
+
 * listWidth
-+ maxListWidth
+
+
