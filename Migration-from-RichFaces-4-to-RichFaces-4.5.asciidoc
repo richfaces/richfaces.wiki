@@ -1,5 +1,5 @@
 == Introduction
-RichFaces 4.5 are a hybrid version containg a core logic from RichFaces 5 along with whole set of it's component while allowing you to keep using RichFaces 4 components. This article will explain how to migrate your application, what problems may appear and how to deal with them.
+RichFaces 4.5 are a hybrid version containing a core logic from RichFaces 5 along with whole set of it's components while allowing you to keep using RichFaces 4 components. This article will explain how to migrate your application, what problems might appear and how to deal with them.
 
 === What do you need to change
 If you have an application running with RichFaces 4, it is very easy to migrate to RichFaces 4.5. First step is to change a dependency in your __pom.xml__. Delete previous dependencies on RichFaces 4 and add the following which is "all in one", containing Richfaces 5 core and components along with RichFaces 4 components.
@@ -12,7 +12,7 @@ If you have an application running with RichFaces 4, it is very easy to migrate 
 </dependency>
 ----
 
-This will fetch you correct artifact allowing you to work with RichFaces 4.5. However since you are now using RichFaces 5 core and there was a clean-up in packages you might need to correct some imports in your code. This is covered in following section.
+This will fetch you the correct artifact allowing you to work with RichFaces 4.5. However since you are now using RichFaces 5 core and there was a clean-up in packages you might need to correct some imports in your code. This is covered in following section.
 
 === Problems you might come across
 The following list of changes is **not complete** and covers only the changes I have discovered while transferring testing application to RichFaces 4.5.
