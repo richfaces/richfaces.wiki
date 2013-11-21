@@ -22,7 +22,7 @@ The following list of changes is **not complete** and covers only the changes I 
 * __org.richfaces.application.push.*__ changed to __org.richfaces.push.*__ (affected classes are: TopicsKey,TopicsContext, MessageException,DefaultMessageDataSerializer)
 * __org.ajax4jsf.model.DataComponentState__ changed to __org.richfaces.model.DataComponentState__
 * __org.richfaces.component.SortOrder__ changed to __org.richfaces.model.SortOrder__
-* __org.richfaces.application.ServiceTracker__ changed to __org.richfaces.services.ServiceTracker
+* __org.richfaces.application.ServiceTracker__ changed to __org.richfaces.services.ServiceTracker__
 * __org.richfaces.focus.FocusManager__ changed to __org.richfaces.ui.misc.focus.FocusManager__
 * __org.richfaces.cdi.push.Push__ changed to __org.richfaces.push.cdi.Push__
 
