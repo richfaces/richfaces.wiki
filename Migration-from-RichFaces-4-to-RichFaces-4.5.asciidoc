@@ -1,0 +1,41 @@
+== Introduction
+RichFaces 4.5 are a hybrid version containg a core logic from RichFaces 5 along with whole set of it's component while allowing you to keep using RichFaces 4 components. This article will explain how to migrate your application, what problems may appear and how to deal with them.
+
+== What do you need to change
+If you have an application running with RichFaces 4, it is very easy to migrate to RichFaces 4.5. First step is to change a dependency in your __pom.xml__. Delete previous dependencies on RichFaces 4 and add the following which is "all in one", containing Richfaces 5 core and components along with RichFaces 4 components.
+[source, java]
+----
+<dependency>
+    <groupId>org.richfaces.compat</groupId>
+    <artifactId>richfaces-components-rich</artifactId>
+    <version>4.5.0-SNAPSHOT</version>
+</dependency>
+----
+
+This will fetch you correct artifact allowing you to work with RichFaces 4.5. However since you are now using RichFaces 5 core and there was a clean-up in packages you might need to correct some imports in your code. This is covered in following section.
+
+== Problems you might come across
+The following list of changes is **not complete** and covers only the changes I have discovered while transferring testing application to RichFaces 4.5.
+
+. Changes in packages
+
+* __org.richfaces.application.push.*__ changed to __org.richfaces.push.*__ (affected classes are: TopicsKey,TopicsContext, MessageException,DefaultMessageDataSerializer)
+* __org.ajax4jsf.model.DataComponentState__ changed to __org.richfaces.model.DataComponentState__
+* __org.richfaces.component.SortOrder__ changed to __org.richfaces.model.SortOrder__
+* __org.richfaces.application.ServiceTracker__ changed to __org.richfaces.services.ServiceTracker
+* __org.richfaces.focus.FocusManager__ changed to __org.richfaces.ui.misc.focus.FocusManager__
+* __org.richfaces.cdi.push.Push__ changed to __org.richfaces.push.cdi.Push__
+
+. JavaScript API of components
+
+You are now bound to use RichFaces 5 syntax to acces JS API of components which was changed to **'RichFaces.component('componentIdInHtmlPage')'**. So take care to change this in your code.
+
+== Namespaces
+In order to use both, Richfaces 4 and RichFaces 5 components, you need to use different namespaces.
+
+. Richfaces 4 components
+This stayed the same, therefore anything you had in your application will work. The namespace is
+__xmlns:rich="http://richfaces.org/rich"__ and __xmlns:a4j="http://richfaces.org/a4j"__.
+
+. RichFaces 5 components
+If you want to use these components just use this namespace: __xmlns:r="http://richfaces.org"__. This one namespace contains both rich and a4j components.
