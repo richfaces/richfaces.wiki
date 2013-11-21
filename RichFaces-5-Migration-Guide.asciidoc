@@ -6,6 +6,10 @@ Are you looking to take advantage of the new features, capabilities, and themes 
 
 The migration from RichFaces 4 to RichFaces 5 is much smaller in scope than that migrating from https://community.jboss.org/wiki/RichFacesMigrationGuide33x-4xMigration[RichFaces 3 to RichFaces 4].  This is due to the JSF 1 to JSF 2 migration that accompanied the RichFaces 3 to RichFaces 4 migration.  With RichFaces 5, we continue to use the same JSF major version as RichFaces 4.  The changes in RichFaces 5 are centred around a new component architecture and a cleanup of the java package structure.  The java and facelet APIs will remain largely the same, minimising the effort required to migrate your applications.
 
+=== How to migrate from Richfaces 4 to RichFaces 4.5?
+
+If you have an application running with Richfaces 4, you might want to migrate to RichFaces 4.5 allowing you to use RichFaces 5 components and features while you can keep using RichFaces 4 components you already have. It is pretty simple and requires only few changes. For more information follow this https://github.com/richfaces/richfaces/wiki/Migration-from-RichFaces-4-to-RichFaces-4.5[link].
+
 === New approach to styling/themes
 
 With RichFaces 5 we have adopted LESS/Bootstrap as the mechanism for styling and theming RichFaces applications.  This gives developer a better out-of-the L&F, and opens up theming Richfaces applications to the large world of Bootstrap themes available.
