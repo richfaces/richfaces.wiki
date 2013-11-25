@@ -15,4 +15,4 @@ Warning: Work in progress - it will be refactored and reformatted once done
 ** ontarget*
 *** _(ontargetblur, ontargetclick, ontargetdblclick, ontargetfocus, ontargetkeydown, ontargetkeypress, ontargetkeyup, ontargetmousedown, ontargetmousemove, ontargetmouseout, ontargetmouseover, ontargetmouseup)_
 * following attributes were introduced in RF5:
-** ``caption`` - The text placed above the list of items
+** `caption` - The text placed above the list of items
