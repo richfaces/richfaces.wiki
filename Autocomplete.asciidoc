@@ -6,6 +6,15 @@
 
 - mode=lazyClient was removed (didn't make sense)
 
+- setValue / getValue not supported yet
+
+
+Renamed attributes
+=====================
+
+- showPopup() -> search()
+- hidePopup() -> close()
+
 == Added attributes
 
 - all autocomplete events: ['search', 'open', 'focus', 'select', 'close', 'change']
