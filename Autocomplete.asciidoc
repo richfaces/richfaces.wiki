@@ -4,6 +4,8 @@
 
 - selectitem replaced by select (aliased for now)
 
+- mode=lazyClient was removed (didn't make sense)
+
 == Added attributes
 
 - all autocomplete events: ['search', 'open', 'focus', 'select', 'close', 'change']
