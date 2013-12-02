@@ -1,14 +1,5 @@
-The `<r:orderingList>` in RichFaces 5 is based off of the OrderingList widget.  the migration was tracked in the jira issue https://issues.jboss.org/browse/RF-13082[RF-13082].
+The `<r:orderingList>` in RichFaces 5 is based off of the http://www.richwidgets.io/api/classes/orderingList.html[OrderingList widget]. The migration was tracked in the jira issue https://issues.jboss.org/browse/RF-13082[RF-13082].
 
-The following RichFaces 4 attributes are not present in RichFaces 5:
+The following RichFaces 4 attributes are not present in RichFaces 5: `disabledClass`, `headerClass`, `itemClass`, `selectItemClass`, `onlist*` (_onlistclick, onlistdblclick, onlistkeydown, onlistkeypress, onlistkeyup, onlistmousedown, onlistmousemove, onlistmouseout, onlistmouseover, onlistmouseup_), `listWidth`.
 
-* disabledClass
-* headerClass
-* itemClass
-* selectItemClass
-
-* onlist*
-
-* listWidth
-
-
+JavaScript API now contains methods: `add`, `connectWith`, `destroy`, `getOrderedElements`, `getOrderedKeys`, `getSelected`, `isSelected`, `moveDown`, `moveLast`, `moveTop`, `moveUp`, `remove`, `selectItem`, `unSelectAll`, `unSelectItem`.
