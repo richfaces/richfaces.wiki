@@ -2,6 +2,6 @@ The `<r:orderingList>` in RichFaces 5 is based off of the http://www.richwidgets
 
 * The following attributes were removed: `disabledClass`, `headerClass`, `itemClass`, `selectItemClass`, `onlist*` (_onlistclick, onlistdblclick, onlistkeydown, onlistkeypress, onlistkeyup, onlistmousedown, onlistmousemove, onlistmouseout, onlistmouseover, onlistmouseup_), `listWidth`.
 
-* JavaScript API now contains methods: `moveDown`, `moveFirst`, `moveLast`, `moveUp`, `remove`, `selectAll`, `selectItem`, `unSelectAll`, `unSelectItem`.
+* JavaScript API now contains methods: `moveDown`, `moveFirst`, `moveLast`, `moveUp`, `getSelected`, `selectAll`, `selectItem`, `unSelectAll`, `unSelectItem`.
 
 * List items can be ordered by mouse (drag and drop).
