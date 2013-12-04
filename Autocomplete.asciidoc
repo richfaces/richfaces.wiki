@@ -9,8 +9,8 @@
 - setValue / getValue not supported yet
 
 
-Renamed attributes
-=====================
+== Renamed attributes
+
 
 - showPopup() -> search()
 - hidePopup() -> close()
@@ -19,3 +19,8 @@ Renamed attributes
 
 - all autocomplete events: ['search', 'open', 'focus', 'select', 'close', 'change']
 http://api.jqueryui.com/autocomplete/
+
+== Changed default values
+
+* ``autofill`` is by default ``true`` in RF5
+* ``selectFirst`` is by default ``true`` in RF5
