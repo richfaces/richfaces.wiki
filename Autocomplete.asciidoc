@@ -22,5 +22,5 @@ http://api.jqueryui.com/autocomplete/
 
 == Changed default values
 
-* ``autofill`` is by default ``true`` in RF5
-* ``selectFirst`` is by default ``true`` in RF5
+* `autofill` is by default `true` in RF5
+* `selectFirst` is by default `true` in RF5
