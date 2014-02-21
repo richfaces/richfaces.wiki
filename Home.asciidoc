@@ -1,3 +1,5 @@
 == Welcome to the RichFaces wiki!
 
 Check out the link:wiki/RichFaces-5-Migration-Guide[RichFaces-5-Migration-Guide] wiki pages.
+
+Read about the tools available to help with link:wiki/Debugging-RichFaces[Debugging-RichFaces].
