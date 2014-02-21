@@ -1,0 +1,75 @@
+= Debugging RichFaces 4/5 Issues
+
+== Prepare for Debugging
+
+* switch JSF to https://blogs.oracle.com/rlubke/entry/jsf_2_0_new_feature2[Development mode] using `javax.faces.PROJECT_STAGE=Development` as web.xml context-param
+* turn off http://docs.jboss.org/richfaces/latest_4_X/Developer_Guide/en-US/html/chap-Developer_Guide-Advanced_features.html#sect-Developer_Guide-Advanced_features-Resource_optimization[Resource Optimization] using `org.richfaces.resourceOptimization.enabled=false` as web.xml context-param
+* place http://docs.jboss.org/richfaces/latest_4_X/Component_Reference/en-US/html/chap-Component_Reference-Processing_management.html#sect-Component_Reference-Processing_management-a4jlog[`<a4j:log mode="console" level="DEBUG" />`] to the page (logs to the browser console)
+* place http://www.jsftoolbox.com/documentation/facelets/10-TagReference/facelets-ui-debug.html[`<ui:debug hotkey="0" />`] to the page (open tree view using `Ctrl+Shift+0` (zero!)) 
+
+== Updated files
+
+=== `web.xml`:
+
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+    xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="richfaces-showcase"
+    version="3.0">
+    
+    <context-param>
+        <param-name>javax.faces.PROJECT_STAGE</param-name>
+        <param-value>Development</param-value>
+    </context-param>
+    <context-param>
+        <param-name>org.richfaces.resourceOptimization.enabled</param-name>
+        <param-value>false</param-value>
+    </context-param>
+</web-app>
+----
+
+=== `my-facelet.xhtml`:
+
+----
+<a4j:log mode="console" level="DEBUG" />
+<ui:debug hotkey="0" />
+----
+
+*OR BETTER*:
+
+----
+<c:if test="#{initParam['javax.faces.PROJECT_STAGE'] eq 'Development'}">
+    <a4j:log mode="console" level="DEBUG" />
+    <ui:debug hotkey="0" />
+</c:if>
+----
+
+
+== Check-List
+
+1. check *server console*
+2. check *browser console*
+
+== Server Console
+
+This is rather straight-forward, just check whether some JSF or RichFaces errors or warnings aren't indicated in a log.
+
+== Browser Debugging
+
+1. Open a Dev Tools (see Dev Tools later) (usually `F12`)
+2. check `Console` tab (if you placed `<a4j:log />` into a page, you will see RichFaces/JSF logging into a browser console)
+3. check a JSF component-tree structure in `<ui:debug />` (you can open it using `Ctrl+Shift+0` (zero!))
+
+
+== Debugging AJAX Requests
+
+First, you need to check request and response, you can use either output of `<a4j:log />` or `Network` tab.
+
+In the Network tab, see that the XML response particular updates for given part of the page (`<update id="clientId" />`).
+
+== Dev Tools Documentation
+
+* https://developers.google.com/chrome-developer-tools/[Chrome Dev Tools]
+* http://getfirebug.com/wiki/[Firebug]
+* http://www.opera.com/dragonfly/documentation/[Dragonfly]
+* http://msdn.microsoft.com/en-us/library/ie/gg589512.aspx[IE Dev Tools]
