@@ -39,3 +39,38 @@ __xmlns:rich="http://richfaces.org/rich"__ and __xmlns:a4j="http://richfaces.org
 
 . RichFaces 5 components
 If you want to use these components just use this namespace: __xmlns:r="http://richfaces.org"__. This one namespace contains both rich and a4j components.
+
+=== CDK
+The maven build requires a 2 step process now with a set to precompile before the cdk runs
+
+[source, xml]
+----
+<plugins>
+   <plugin>
+	<artifactId>maven-compiler-plugin</artifactId>
+		<executions>
+			<execution>
+				<id>precompile-sources-for-cdk</id>
+				<phase>generate-sources</phase>
+				<goals>
+					<goal>compile</goal>
+				</goals>
+			</execution>
+		</executions>
+	</plugin>
+	<plugin>
+		<groupId>org.richfaces.cdk</groupId>
+		<artifactId>richfaces-cdk-maven-plugin</artifactId>
+		<version>${org.richfaces.cdk.version}</version>
+		<executions>
+			<execution>
+				<id>cdk-generate-sources</id>
+				<phase>process-sources</phase>
+				<goals>
+					<goal>generate</goal>
+				</goals>
+			</execution>
+		</executions>
+	</plugin>
+</plugins>
+----
