@@ -1,5 +1,7 @@
-== Welcome to the RichFaces wiki!
+== Welcome to the RichFaces GitHub wiki!
 
-Check out the link:wiki/RichFaces-5-Migration-Guide[RichFaces-5-Migration-Guide] wiki pages.
+NOTE: The bulk of the RichFaces wiki pages are still available on the https://developer.jboss.org/wiki/richfaceswikihomepage[jboss.org RichFaces wiki].  Pages are being migrated here on a one-at-a-time basis.
+
+Check out the link:wiki/Migration-from-RichFaces-4-to-RichFaces-4.5[RichFaces-4.5-Migration-Guide] wiki page.
 
 Read about the tools available to help with link:wiki/Debugging-RichFaces[Debugging-RichFaces].
