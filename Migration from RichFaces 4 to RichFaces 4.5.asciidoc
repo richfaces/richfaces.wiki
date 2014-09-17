@@ -17,6 +17,9 @@ NOTE: Prior releases of RichFaces required using a BOM to manage the project dep
 
 This will fetch you the correct artifact allowing you to work with RichFaces 4.5.
 
+=== Deployment container changes
+A bug in Mojarra (https://java.net/jira/browse/JAVASERVERFACES-3157[JAVASERVERFACES-3157]) affects the ExtendedPartialViewContext in RichFaces 4.5.  As such we've implemented a check that you are running a patched version of Mojarra &#8805; 2.1.28 or &#8805; 2.2.6.
+
 === Breaking API changes in RichFaces 4.5
 Feel free to issue a pull request with any changes you've come across.
 
@@ -75,7 +78,11 @@ RichFaces 4.5 introduces a new syntax to access the JavaScript API of components
 |===
 
 === Component-level changes
+== DataTable
 RichFaces 4.5 extends the built-in sorting and filtering capabilities of the ExtendedDataTable to the simpler DataTable.  If you have existing applications using custom controls, you will want to either remove the custom controls in favor of the built-in controls, or disable the built-in controls.  Refer to the http://docs.jboss.org/richfaces/latest_4_5_X/Component_Reference/en-US/html_single/#sect-Component_Reference-Table_filtering-builtin_filtering[Component Reference] for details on disabling the built-in controls.
+
+== FileUpload
+The Fileupload component is no longer compatible with IE 9.
 
 === CDK
 If you use the RichFaces CDK to build custom components, you'll need to change your maven configuration.
