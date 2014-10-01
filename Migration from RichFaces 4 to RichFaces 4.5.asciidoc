@@ -21,61 +21,23 @@ This will fetch you the correct artifact allowing you to work with RichFaces 4.5
 A bug in Mojarra (https://java.net/jira/browse/JAVASERVERFACES-3157[JAVASERVERFACES-3157]) affects the ExtendedPartialViewContext in RichFaces 4.5.  As such we've implemented a check that you are running a patched version of Mojarra &#8805; 2.1.28 or &#8805; 2.2.6.
 
 === Breaking API changes in RichFaces 4.5
-Feel free to issue a pull request with any changes you've come across.
+Feel free to issue a pull request to this wiki page with any changes you've come across.
 
 ==== Changes in packages
 
 As of 4.5.0.CR1 we expect that there are *no* breaking class package changes.
 
-|===
-|Notes: |Class prior to RichFaces 4.5 |New class in RichFaces 4.5
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13821[RF-13821]
-| `org.richfaces.component.html.HtmlInputNumberSpinner`
-| `org.richfaces.component.UIInputNumberSpinner`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13821[RF-13821]
-| `org.richfaces.component.html.HtmlInputNumberSlider`
-| `org.richfaces.component.UIInputNumberSlider`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UICollapsibleSubTableToggler` 
-| `org.richfaces.component.UICollapsibleSubTableToggleControl`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UIInputNumberSlider 
-| `org.richfaces.component.html.HtmlInputNumberSlider`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UIInputNumberSpinner`
-| `org.richfaces.component.html.HtmlInputNumberSpinner`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UIRichMessage`
-| `org.richfaces.component.html.HtmlMessage`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UIRichMessages`
-| `org.richfaces.component.html.HtmlMessages`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UINotifyMessage`
-| `org.richfaces.component.html.HtmlNotifyMessage`
-
-| Resolved in 4.5.0.CR1 https://issues.jboss.org/browse/RF-13835[RF-13835]
-| `org.richfaces.component.UINotifyMessages`
-| `org.richfaces.component.html.HtmlNotifyMessages`
-|===
-
 ==== JavaScript API changes
 
-RichFaces 4.5 introduces a new syntax to access the JavaScript API of components to avoid confusion with the jQuery `$` global.  With https://issues.jboss.org/browse/RF-13834[RF-13834] however we will introduce a function alias to ease the migration process (will be available in 4.5.0.CR1)
+RichFaces 4.5 introduces a new syntax to access the JavaScript API of components to avoid confusion with the jQuery `$` global.
 
 |===
 |Syntax prior to RichFaces 4.5 |New syntax in RichFaces 4.5
 | `RichFaces.$('componentIdInHtmlPage')`
 | `RichFaces.component('componentIdInHtmlPage')`
 |===
+
+NOTE: We have https://issues.jboss.org/browse/RF-13834[provided a function alias] to ease the migration process, however using the deprecated `RichFaces.$` syntax will generate a warning in the javascript console.
 
 === Component-level changes
 == DataTable
